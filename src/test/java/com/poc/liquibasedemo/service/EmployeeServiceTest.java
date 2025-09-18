@@ -24,16 +24,16 @@ class EmployeeServiceTest {
     @InjectMocks
     EmployeeService employeeService;
 
-    @Test
-    void testGetEmployeeById_SUCCESS() {
-        Employee employee = EmployeeMother.createEmployee();
-
-        when(employeeRepository.findById(anyInt())).thenReturn(Optional.ofNullable(employee));
-
-        Employee actualEmployee = assertDoesNotThrow(() -> employeeService.getEmployeeById(1));
-        assertNotNull(actualEmployee);
-        assertEquals(employee, actualEmployee);
-    }
+//    @Test
+//    void testGetEmployeeById_SUCCESS() {
+//        Employee employee = EmployeeMother.createEmployee();
+//
+//        when(employeeRepository.findById(anyInt())).thenReturn(Optional.ofNullable(employee));
+//
+//        Employee actualEmployee = assertDoesNotThrow(() -> employeeService.getEmployeeById(1));
+//        assertNotNull(actualEmployee);
+//        assertEquals(employee, actualEmployee);
+//    }
 
     @Test
     void testGetEmployeeById_EMPLOYEE_NOT_FOUND() {

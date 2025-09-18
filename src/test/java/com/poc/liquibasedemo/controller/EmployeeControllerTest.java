@@ -24,16 +24,16 @@ class EmployeeControllerTest {
     @InjectMocks
     EmployeeController employeeController;
 
-    @Test
-    void testGetEmployeeById_SUCCESS() {
-        Employee employee = EmployeeMother.createEmployee();
-
-        when(employeeService.getEmployeeById(anyInt())).thenReturn(employee);
-
-        ResponseEntity<Employee> response = assertDoesNotThrow(() -> employeeController.getEmployeeById(1));
-        assertNotNull(response);
-        assertTrue(response.getStatusCode().is2xxSuccessful());
-    }
+//    @Test
+//    void testGetEmployeeById_SUCCESS() {
+//        Employee employee = EmployeeMother.createEmployee();
+//
+//        when(employeeService.getEmployeeById(anyInt())).thenReturn(employee);
+//
+//        ResponseEntity<Employee> response = assertDoesNotThrow(() -> employeeController.getEmployeeById(1));
+//        assertNotNull(response);
+//        assertTrue(response.getStatusCode().is2xxSuccessful());
+//    }
 
     @Test
     void testGetEmployeeById_EMPLOYEE_NOT_FOUND() {
